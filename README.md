@@ -32,3 +32,29 @@ En donde:
 * **&beta;<sub>1</sub>:** representa el cambio esperado en la proporción de cobertura de las pensiones no contributivas ante un aumento de una unidad en la proporción de informalidad laboral, manteniendo constante el resto del modelo. En términos prácticos, un aumento de 0.01 en la informalidad (un punto porcentual) se asocia con un cambio de 0.01 en la cobertura.
 * **<i>u<sub>t</sub></i>:** término de error.
 * **<i>t</i>:** año de observación, de 2007 a 2024.
+
+## Metodología
+
+Se realiza un análisis estadístico y econométrico que incluye:
+
+* Estadística descriptiva.
+
+* Análisis gráfico de las variables.
+
+* Correlación de Pearson.
+
+* Regresión lineal por Mínimos Cuadrados Ordinarios (MCO).
+
+* Pruebas de diagnóstico.
+
+* Errores estándar robustos HAC.
+
+* Pruebas de estacionariedad Dickey-Fuller aumentada (ADF).
+
+* Estimación en primeras diferencias.
+
+## Ejecución
+
+El análisis se encuentra desarrollado en el notebook Proyecto_Econometría I - RMCI.ipynb, el cual puede abrirse y ejecutarse directamente en Google Colab.
+
+Los datos utilizados están incorporados en el código del notebook, por lo que no es necesario cargar archivos externos para reproducir el análisis.
