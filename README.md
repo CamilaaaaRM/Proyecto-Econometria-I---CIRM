@@ -58,3 +58,6 @@ Se realiza un análisis estadístico y econométrico que incluye:
 El análisis se encuentra desarrollado en el notebook Proyecto_Econometría I - RMCI.ipynb, el cual puede abrirse y ejecutarse directamente en Google Colab.
 
 Los datos utilizados están incorporados en el código del notebook, por lo que no es necesario cargar archivos externos para reproducir el análisis.
+
+## Google Colab
+Link: https://colab.research.google.com/drive/1CH70K8VAa8Y55KJ0_XCtfGRYUJuYxYy1
